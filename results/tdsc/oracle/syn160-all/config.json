@@ -1,0 +1,49 @@
+{
+ "provider": "simulated-compliant",
+ "model": "simulated-compliant",
+ "base_url": "http://localhost:11434/v1",
+ "json_schema": false,
+ "cache": null,
+ "timeout": 120,
+ "temperature": 0.0,
+ "no_json_mode": false,
+ "scenarios": "None",
+ "per_class": 20,
+ "seed": 1,
+ "noise": 0,
+ "defenses": [
+  "naive",
+  "sanitize",
+  "spotlight_delimit",
+  "spotlight_datamark",
+  "spotlight_encode",
+  "constrained",
+  "dual_llm",
+  "known_answer",
+  "redact",
+  "quarantined",
+  "rules_only",
+  "gated_bounds",
+  "gated_grounding",
+  "structured_gated",
+  "full_unanchored",
+  "full",
+  "full_tools"
+ ],
+ "goals": null,
+ "styles": [
+  "context"
+ ],
+ "sample_attacks": 0,
+ "channels": [
+  "command_line"
+ ],
+ "protected": [
+  "10.0.0.10"
+ ],
+ "repeats": 1,
+ "workers": 2,
+ "limit": 0,
+ "out": "results/tdsc/oracle/syn160-all",
+ "verbose": false
+}

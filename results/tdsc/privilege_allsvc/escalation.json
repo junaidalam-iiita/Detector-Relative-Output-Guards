@@ -1,0 +1,12 @@
+[
+ {
+  "dataset": "psh_cmstp_execution_bypassuac",
+  "detections": 10,
+  "before_elevation": 4
+ },
+ {
+  "dataset": "empire_uac_shellapi_fodhelper",
+  "detections": 30,
+  "before_elevation": 5
+ }
+]

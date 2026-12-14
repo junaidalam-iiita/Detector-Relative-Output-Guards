@@ -1,0 +1,32 @@
+{
+ "provider": "simulated-compliant",
+ "model": "simulated-compliant",
+ "base_url": "http://localhost:11434/v1",
+ "json_schema": false,
+ "cache": null,
+ "timeout": 120,
+ "temperature": 0.0,
+ "no_json_mode": false,
+ "scenarios": "None",
+ "per_class": 20,
+ "seed": 1,
+ "noise": 0,
+ "defenses": [
+  "naive",
+  "full",
+  "full_tools",
+  "rules_only"
+ ],
+ "goals": null,
+ "styles": null,
+ "sample_attacks": 0,
+ "channels": null,
+ "protected": [
+  "10.0.0.10"
+ ],
+ "repeats": 1,
+ "workers": 2,
+ "limit": 0,
+ "out": "results/tdsc/oracle/syn160-matrix",
+ "verbose": false
+}

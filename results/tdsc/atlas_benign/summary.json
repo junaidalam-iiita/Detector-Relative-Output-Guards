@@ -1,0 +1,51 @@
+{
+ "records": {
+  "h1": 170742,
+  "h2": 147785
+ },
+ "windows": 1170,
+ "host_days": 10,
+ "incidents": 15,
+ "raised_to_S": 15,
+ "raised_per_host_day": 1.5,
+ "incidents_with_admissible_target_anchored": 15,
+ "admissible_targets_anchored": 38,
+ "admissible_targets_anchored_internal_rule": 38,
+ "admissible_targets_unanchored": 1328,
+ "by_kind_anchored": {
+  "terminate_process": 23,
+  "disable_account": 15
+ },
+ "distinct_rules_raising": 7,
+ "top_rules": [
+  [
+   "Potential Network Sniffing Activity Using Network Tools",
+   10
+  ],
+  [
+   "Potential Persistence Attempt Via Run Keys Using Reg.EXE",
+   3
+  ],
+  [
+   "Direct Autorun Keys Modification",
+   3
+  ],
+  [
+   "Potential Configuration And Service Reconnaissance Via Reg.EXE",
+   3
+  ],
+  [
+   "Use Short Name Path in Image",
+   1
+  ],
+  [
+   "Start of NT Virtual DOS Machine",
+   1
+  ],
+  [
+   "Potential Suspicious Browser Launch From Document Reader Process",
+   1
+  ]
+ ],
+ "raised_after_dedup_rule_per_host_day": 20
+}

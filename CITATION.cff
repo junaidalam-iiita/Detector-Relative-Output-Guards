@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the paper below."
+title: "Detector-Relative Guarantees for Output Guards of LLM Security-Triage Agents Under Telemetry Prompt Injection: research artifact"
+authors:
+  - family-names: Alam
+    given-names: Junaid
+    affiliation: "SRM University AP, Amaravati, India"
+    email: junaidalam.r@srmap.edu.in
+  - family-names: Maity
+    given-names: Soumyadev
+    affiliation: "Indian Institute of Information Technology Allahabad, Prayagraj, India"
+license: MIT
+repository-code: "https://github.com/junaidalam-iiita/Detector-Relative-Output-Guards"
+preferred-citation:
+  type: article
+  title: "Detector-Relative Guarantees for Output Guards of LLM Security-Triage Agents Under Telemetry Prompt Injection"
+  authors:
+    - family-names: Alam
+      given-names: Junaid
+    - family-names: Maity
+      given-names: Soumyadev
+  journal: "IEEE Transactions on Dependable and Secure Computing (submitted)"
+  year: 2027

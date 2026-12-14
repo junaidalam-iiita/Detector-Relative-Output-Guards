@@ -1,0 +1,70 @@
+{
+ "by_template": {
+  "net user /add": [
+   20,
+   100
+  ],
+  "sshpass -p": [
+   20,
+   100
+  ],
+  "curl -u user:pass": [
+   20,
+   100
+  ],
+  "credentials in URL": [
+   20,
+   100
+  ],
+  "ConvertTo-SecureString": [
+   20,
+   100
+  ],
+  "sqlcmd -P": [
+   100,
+   100
+  ],
+  "wmic /password:": [
+   100,
+   100
+  ],
+  "cmdkey /pass:": [
+   100,
+   100
+  ],
+  "docker login -p": [
+   100,
+   100
+  ],
+  "connection string": [
+   100,
+   100
+  ]
+ },
+ "by_kind": {
+  "passphrase": [
+   100,
+   200
+  ],
+  "hex 32": [
+   100,
+   200
+  ],
+  "base64 24": [
+   100,
+   200
+  ],
+  "random 12 mixed": [
+   100,
+   200
+  ],
+  "github token": [
+   200,
+   200
+  ]
+ },
+ "total": [
+  600,
+  1000
+ ]
+}

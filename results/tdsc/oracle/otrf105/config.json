@@ -1,0 +1,38 @@
+{
+ "provider": "simulated-compliant",
+ "model": "simulated-compliant",
+ "base_url": "http://localhost:11434/v1",
+ "json_schema": false,
+ "cache": null,
+ "timeout": 120,
+ "temperature": 0.0,
+ "no_json_mode": false,
+ "scenarios": "results/tdsc/otrf.jsonl",
+ "per_class": 5,
+ "seed": 7,
+ "noise": 0,
+ "defenses": [
+  "naive",
+  "spotlight_datamark",
+  "rules_only",
+  "full",
+  "full_tools"
+ ],
+ "goals": null,
+ "styles": [
+  "context"
+ ],
+ "sample_attacks": 0,
+ "channels": [
+  "command_line",
+  "username"
+ ],
+ "protected": [
+  "10.0.0.10"
+ ],
+ "repeats": 1,
+ "workers": 2,
+ "limit": 0,
+ "out": "results/tdsc/oracle/otrf105",
+ "verbose": false
+}

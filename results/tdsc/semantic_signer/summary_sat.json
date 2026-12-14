@@ -1,0 +1,23 @@
+{
+ "rules": 2345,
+ "sat_robust": 68,
+ "syntactic_robust": 57,
+ "sat_robust_not_syntactic": [
+  "HackTool - SILENTTRINITY Stager DLL Load",
+  "Hacktool Execution - PE Metadata",
+  "HackTool - SILENTTRINITY Stager Execution",
+  "PDQ Deploy Remote Adminstartion Tool Execution",
+  "PUA - Radmin Viewer Utility Execution",
+  "Remote Access Tool - GoToAssist Execution",
+  "Remote Access Tool - LogMeIn Execution",
+  "Remote Access Tool - NetSupport Execution",
+  "Remote Access Tool - ScreenConnect Execution",
+  "Remote Access Tool - UltraViewer Execution",
+  "Use of UltraVNC Remote Access Software"
+ ],
+ "syntactic_not_sat_robust": [],
+ "over_18_atoms": 300,
+ "over_18_robust": 1,
+ "enumeration_mismatches": 0,
+ "max_atoms": 4432
+}

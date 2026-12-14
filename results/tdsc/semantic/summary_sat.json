@@ -1,0 +1,11 @@
+{
+ "rules": 2345,
+ "sat_robust": 57,
+ "syntactic_robust": 57,
+ "sat_robust_not_syntactic": [],
+ "syntactic_not_sat_robust": [],
+ "over_18_atoms": 300,
+ "over_18_robust": 1,
+ "enumeration_mismatches": 0,
+ "max_atoms": 4432
+}

@@ -1,0 +1,16 @@
+{
+ "rules_total": 2345,
+ "syntactic_robust": 57,
+ "semantic_robust": 57,
+ "matches": 4608,
+ "match_robust": 220,
+ "match_undecided": 0,
+ "certified_floor_rewrite_all": 49,
+ "certified_floor_rewrite_in_scope": 25,
+ "in_scope_recordings": 45,
+ "rules_over_18_atoms": 300,
+ "rules_over_18_atoms_robust_by_sat": 1,
+ "sat_robust": 57,
+ "enumeration_vs_sat_mismatches": 0,
+ "note": "rule level decided exactly by evaluation/semantic_sat.py; match level by semantic_robustness.py with z3 for large rules; floors by attacker_reach.py with matches.jsonl and privilege_strata.py"
+}

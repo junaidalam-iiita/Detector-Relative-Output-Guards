@@ -1,0 +1,8 @@
+# Evaluation dependencies (in addition to backend/requirements.txt).
+pySigma>=0.11          # Sigma rule parsing for the SigmaHQ census and OTRF/ATLASv2 matching
+z3-solver>=4.12        # SAT decision of rule robustness (Proposition 1)
+PyYAML>=6              # rule metadata and OTRF metadata
+matplotlib>=3.8        # paper figures
+hypothesis>=6          # property-based tests of the guard
+# Optional, only for the small-model runs (RQ3-RQ5):
+# llama-cpp-python>=0.2  # local 4-bit Qwen2.5-0.5B and Llama-3.2-1B

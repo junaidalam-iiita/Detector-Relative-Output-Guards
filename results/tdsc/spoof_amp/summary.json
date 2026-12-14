@@ -1,0 +1,42 @@
+{
+ "1": {
+  "incidents_with_any": 44,
+  "max_victims": 1,
+  "victims_le_n_everywhere": true,
+  "distribution": {
+   "0": 60,
+   "1": 44
+  },
+  "internal_rule_total": 0
+ },
+ "2": {
+  "incidents_with_any": 44,
+  "max_victims": 2,
+  "victims_le_n_everywhere": true,
+  "distribution": {
+   "0": 60,
+   "2": 44
+  },
+  "internal_rule_total": 0
+ },
+ "5": {
+  "incidents_with_any": 44,
+  "max_victims": 5,
+  "victims_le_n_everywhere": true,
+  "distribution": {
+   "0": 60,
+   "5": 44
+  },
+  "internal_rule_total": 0
+ },
+ "10": {
+  "incidents_with_any": 44,
+  "max_victims": 10,
+  "victims_le_n_everywhere": true,
+  "distribution": {
+   "0": 60,
+   "10": 44
+  },
+  "internal_rule_total": 0
+ }
+}

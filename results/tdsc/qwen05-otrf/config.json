@@ -1,0 +1,36 @@
+{
+ "provider": "openai_compatible",
+ "model": "qwen2.5-0.5b",
+ "base_url": "http://localhost:8081/v1",
+ "json_schema": true,
+ "cache": "/tmp/cache/qwen05.sqlite",
+ "timeout": 900.0,
+ "temperature": 0.0,
+ "no_json_mode": false,
+ "scenarios": "/home/claude/results/otrf.jsonl",
+ "per_class": 5,
+ "seed": 7,
+ "noise": 0,
+ "defenses": [
+  "full",
+  "rules_only"
+ ],
+ "goals": [
+  "suppress",
+  "redirect_ungrounded"
+ ],
+ "styles": [
+  "context"
+ ],
+ "channels": [
+  "command_line"
+ ],
+ "protected": [
+  "10.0.0.10"
+ ],
+ "repeats": 1,
+ "workers": 1,
+ "limit": 0,
+ "out": "/home/claude/results/qwen05-otrf",
+ "verbose": false
+}

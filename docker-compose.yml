@@ -1,0 +1,38 @@
+services:
+  backend:
+    build: ./backend
+    environment:
+      AGENTSEC_ENV: ${AGENTSEC_ENV:-development}
+      DATABASE_URL: ${DATABASE_URL:-}
+      AGENTSEC_SECRET_KEY: ${AGENTSEC_SECRET_KEY:?set AGENTSEC_SECRET_KEY}
+      AGENTSEC_BOOTSTRAP_ADMIN: ${AGENTSEC_BOOTSTRAP_ADMIN:-admin}
+      AGENTSEC_BOOTSTRAP_PASSWORD: ${AGENTSEC_BOOTSTRAP_PASSWORD:?set AGENTSEC_BOOTSTRAP_PASSWORD}
+      AGENTSEC_CORS_ORIGINS: ${AGENTSEC_CORS_ORIGINS:-http://localhost:5173,https://agentsec-ai.vercel.app}
+      AGENTSEC_LLM_PROVIDER: ${AGENTSEC_LLM_PROVIDER:-disabled}
+      AGENTSEC_LLM_API_KEY: ${AGENTSEC_LLM_API_KEY:-}
+      AGENTSEC_LLM_BASE_URL: ${AGENTSEC_LLM_BASE_URL:-http://host.docker.internal:11434/v1}
+      AGENTSEC_LLM_MODEL: ${AGENTSEC_LLM_MODEL:-qwen2.5:7b-instruct}
+      AGENTSEC_LLM_DEFENSE: ${AGENTSEC_LLM_DEFENSE:-structured_gated}
+      AGENTSEC_PROTECTED_TARGETS: ${AGENTSEC_PROTECTED_TARGETS:-}
+    volumes:
+      - agentsec-data:/data
+    ports: ["8000:8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_BASE_URL: ${VITE_API_BASE_URL:?set VITE_API_BASE_URL}
+    ports: ["5173:80"]
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+volumes:
+  agentsec-data:
+

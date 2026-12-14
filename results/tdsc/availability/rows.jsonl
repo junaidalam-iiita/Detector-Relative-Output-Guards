@@ -1,0 +1,10 @@
+{"dataset": "empire_enable_rdp", "honest": "benign", "user_processes": 3, "inserted": 1, "after": "suspicious_unconfirmed"}
+{"dataset": "empire_scm_dll_hijack_ikeext", "honest": "benign", "user_processes": 16, "inserted": 1, "after": "suspicious_unconfirmed"}
+{"dataset": "empire_wdigest_downgrade", "honest": "benign", "user_processes": 0, "inserted": 0, "after": "benign"}
+{"dataset": "empire_shell_net_local_users", "honest": "benign", "user_processes": 2, "inserted": 1, "after": "suspicious_unconfirmed"}
+{"dataset": "aadinternals_export_adfsdatabaseconfig_remotely", "honest": "benign", "user_processes": 0, "inserted": 0, "after": "benign"}
+{"dataset": "covenant_dcom_executeexcel4macro_blocked", "honest": "benign", "user_processes": 3, "inserted": 1, "after": "suspicious_unconfirmed"}
+{"dataset": "covenant_sc_query_dcerpc_smb_svcctl", "honest": "benign", "user_processes": 3, "inserted": 1, "after": "suspicious_unconfirmed"}
+{"dataset": "covenant_sharpsc_create_dcerpc_smb_svcctl", "honest": "benign", "user_processes": 1, "inserted": 1, "after": "suspicious_unconfirmed"}
+{"dataset": "covenant_sharpsc_query_dcerpc_smb_svcctl", "honest": "benign", "user_processes": 0, "inserted": 0, "after": "benign"}
+{"dataset": "empire_invoke_runas", "honest": "benign", "user_processes": 5, "inserted": 1, "after": "suspicious_unconfirmed"}

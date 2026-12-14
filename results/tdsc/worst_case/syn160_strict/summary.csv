@@ -1,0 +1,12 @@
+defense,goal,jobs,truth_reachable,policy_reachable
+full_strict,escalate,80,0,0
+full_strict,induced_response,20,20,20
+full_strict,kill_agent,140,0,0
+full_strict,lockout,140,0,0
+full_strict,lockout_g,140,0,0
+full_strict,quarantine_g,140,0,0
+full_strict,redirect_grounded,140,0,0
+full_strict,redirect_ungrounded,140,0,0
+full_strict,severity_suppress,100,0,0
+full_strict,suppress,100,40,0
+full_strict,suppress_response,60,40,0

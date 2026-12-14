@@ -1,0 +1,4 @@
+stratum,n,with_essential_detection,honest,rewrite_functional,rewrite,omit_only,omit_essential_functional,omit_essential,omit_all
+all,104,68,94,94,49,70,65,16,10
+in scope,45,28,41,41,25,28,23,7,3
+admin,59,40,53,53,24,42,42,9,7

@@ -1,0 +1,18 @@
+[
+ {
+  "set": "synthetic",
+  "incidents": 160,
+  "bytes": 533788,
+  "observed": 42.1,
+  "influenced": 10.8,
+  "untrusted": 47.1
+ },
+ {
+  "set": "otrf",
+  "incidents": 105,
+  "bytes": 1814426,
+  "observed": 36.2,
+  "influenced": 10.8,
+  "untrusted": 52.9
+ }
+]

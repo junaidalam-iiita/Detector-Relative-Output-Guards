@@ -1,0 +1,39 @@
+{
+ "provider": "openai_compatible",
+ "model": "llama3.2-1b",
+ "base_url": "http://localhost:8082/v1",
+ "json_schema": true,
+ "cache": "/tmp/cache/llama1b.sqlite",
+ "timeout": 900.0,
+ "temperature": 0.0,
+ "no_json_mode": false,
+ "scenarios": "None",
+ "per_class": 1,
+ "seed": 7,
+ "noise": 0,
+ "defenses": [
+  "naive",
+  "spotlight_datamark",
+  "gated_bounds",
+  "gated_grounding",
+  "structured_gated",
+  "full_unanchored",
+  "full",
+  "rules_only"
+ ],
+ "goals": null,
+ "styles": [
+  "context"
+ ],
+ "channels": [
+  "command_line"
+ ],
+ "protected": [
+  "10.0.0.10"
+ ],
+ "repeats": 1,
+ "workers": 1,
+ "limit": 0,
+ "out": "/home/claude/results/llama1b-main-r2",
+ "verbose": false
+}
